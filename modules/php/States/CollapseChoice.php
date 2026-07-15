@@ -83,6 +83,11 @@ class CollapseChoice extends GameState
             'moves'       => $this->game->getMovesData(),
         ]);
 
+        // Stats
+        $this->game->bga->playerStats->inc('collapses_chosen', 1, $playerId);
+
+        $this->game->giveExtraTime($playerId);
+
         return CheckVictory::class;
     }
 

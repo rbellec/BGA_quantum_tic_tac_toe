@@ -70,6 +70,7 @@ class PlayerTurn extends GameState
 
         // Stats
         $this->game->bga->tableStats->inc('turns_number', 1);
+        $this->game->bga->playerStats->inc('spooky_placements', 1, $playerId);
 
         if ($cyclePath !== null) {
             // Cycle detected: store the options; NextTurn activates the opponent,
@@ -77,7 +78,11 @@ class PlayerTurn extends GameState
             $options = $this->game->computeCollapseOptions($cyclePath, $moveNum);
             $this->game->bga->globals->set('collapse_options', $options);
             $this->game->bga->globals->set('collapse_cycle_path', $cyclePath);
+            $this->game->bga->tableStats->inc('cycles_detected', 1);
+            $this->game->bga->playerStats->inc('cycles_created', 1, $playerId);
         }
+
+        $this->game->giveExtraTime($playerId);
 
         return NextTurn::class;
     }

@@ -136,7 +136,6 @@ export class Game {
     // ── Setup ────────────────────────────────────────────────────────────────
 
     setup(gamedatas) {
-        console.log('Quantum Tic Tac Toe — setup', gamedatas);
         this.gamedatas = gamedatas;
 
         // Build board HTML
@@ -163,7 +162,6 @@ export class Game {
         });
 
         this.setupNotifications();
-        console.log('Quantum Tic Tac Toe — setup complete');
     }
 
     // ── Board HTML ────────────────────────────────────────────────────────────

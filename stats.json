@@ -4,7 +4,28 @@
       "id": 10,
       "name": "Number of turns",
       "type": "int"
+    },
+    "cycles_detected": {
+      "id": 20,
+      "name": "Cyclic entanglements created",
+      "type": "int"
     }
   },
-  "player": {}
+  "player": {
+    "spooky_placements": {
+      "id": 10,
+      "name": "Spooky mark placements",
+      "type": "int"
+    },
+    "cycles_created": {
+      "id": 20,
+      "name": "Cyclic entanglements triggered",
+      "type": "int"
+    },
+    "collapses_chosen": {
+      "id": 30,
+      "name": "Collapse directions chosen",
+      "type": "int"
+    }
+  }
 }

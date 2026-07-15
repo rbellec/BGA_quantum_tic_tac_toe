@@ -60,6 +60,10 @@ class Game extends \Bga\GameFramework\Table
 
         // Stats
         $this->bga->tableStats->init('turns_number', 0);
+        $this->bga->tableStats->init('cycles_detected', 0);
+        $this->bga->playerStats->init('spooky_placements', 0);
+        $this->bga->playerStats->init('cycles_created', 0);
+        $this->bga->playerStats->init('collapses_chosen', 0);
 
         $this->activeNextPlayer();
         return PlayerTurn::class;
