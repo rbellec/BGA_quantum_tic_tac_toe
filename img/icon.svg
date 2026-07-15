@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#182240"/>
+      <stop offset="100%" stop-color="#0b1020"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="48" height="48" rx="11" fill="url(#bg)" stroke="#2a3559" stroke-width="1.5"/>
+  <path d="M 14 16 Q 25 8 36 16" fill="none" stroke="#ecf5ff" stroke-width="2" stroke-dasharray="2.5 3.5" opacity="0.85"/>
+  <text x="15" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="20" fill="#ff5f6d">X</text>
+  <text x="35" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="20" fill="#4fc3f7">O</text>
+</svg>

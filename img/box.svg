@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <defs>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#182240"/>
+      <stop offset="100%" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#04060d"/>
+      <stop offset="100%" stop-color="#0a0e1c"/>
+    </linearGradient>
+    <radialGradient id="glowX" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff5f6d" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff5f6d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowO" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4fc3f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4fc3f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="linkglow" x="-60%" y="-200%" width="220%" height="500%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- spine (left 3D edge) -->
+  <polygon points="10,16 40,5 40,275 10,264" fill="url(#spine)"/>
+  <polygon points="10,16 40,5 40,11 12,22" fill="#2a3252" opacity="0.5"/>
+
+  <!-- front face -->
+  <rect x="40" y="5" width="228" height="270" rx="13" fill="url(#front)" stroke="#2a3559" stroke-width="1.5"/>
+  <rect x="41.5" y="6.5" width="225" height="7" rx="6" fill="#ffffff" opacity="0.06"/>
+
+  <!-- mini board -->
+  <g transform="translate(96,34)">
+    <circle cx="58" cy="58" r="70" fill="url(#glowX)"/>
+    <circle cx="58" cy="58" r="70" fill="url(#glowO)"/>
+
+    <!-- entanglement link -->
+    <path d="M 20 20 Q 58 -6 96 20" fill="none" stroke="#ecf5ff" stroke-width="2.4" stroke-dasharray="4 5" opacity="0.9" filter="url(#linkglow)"/>
+
+    <!-- grid cells -->
+    <g fill="#141c31" stroke="#2a3559" stroke-width="1.5">
+      <rect x="0" y="0" width="36" height="36" rx="6"/>
+      <rect x="40" y="0" width="36" height="36" rx="6"/>
+      <rect x="80" y="0" width="36" height="36" rx="6"/>
+      <rect x="0" y="40" width="36" height="36" rx="6"/>
+      <rect x="40" y="40" width="36" height="36" rx="6"/>
+      <rect x="80" y="40" width="36" height="36" rx="6"/>
+      <rect x="0" y="80" width="36" height="36" rx="6"/>
+      <rect x="40" y="80" width="36" height="36" rx="6"/>
+      <rect x="80" y="80" width="36" height="36" rx="6"/>
+    </g>
+
+    <!-- X1 mark, top-left -->
+    <text x="18" y="27" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="24" fill="#ff5f6d">X<tspan font-size="12" dy="4">1</tspan></text>
+    <!-- O2 mark, top-right -->
+    <text x="98" y="27" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="24" fill="#4fc3f7">O<tspan font-size="12" dy="4">2</tspan></text>
+    <!-- classical mark, center, resolved -->
+    <text x="58" y="67" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="26" fill="#64ffda">X<tspan font-size="13" dy="4">3</tspan></text>
+  </g>
+
+  <!-- title -->
+  <text x="154" y="222" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="25" letter-spacing="1.5" fill="#f2f4fb">QUANTUM</text>
+  <text x="154" y="252" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="21" letter-spacing="1" fill="#9fb0d6">TIC-TAC-TOE</text>
+</svg>
