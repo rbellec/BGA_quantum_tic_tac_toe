@@ -93,6 +93,7 @@ class CollapseChoice extends GameState
 
     function zombie(int $playerId): string
     {
-        return $this->actChooseCollapse('A', $playerId);
+        $direction = bga_rand(0, 1) === 0 ? 'A' : 'B';
+        return $this->actChooseCollapse($direction, $playerId);
     }
 }
